@@ -1,0 +1,159 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  margin: 5px;
+  cursor: pointer;
+  background-color: #61dafb;
+  border: none;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #21a1f1;
+}
+
+input {
+  padding: 10px;
+  font-size: 18px;
+  border: 2px solid #61dafb;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  width: 300px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f4f4f4;
+  margin: 5px 0;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: default;
+  transition: all 0.3s ease;
+}
+
+span {
+  display: block;
+  text-align: left;
+}
+
+.status {
+  margin-bottom: 20px;
+  color: #666;
+}
+
+.completed span {
+  text-decoration: line-through;
+  color: #aaa;
+  font-style: italic;
+}
+
+.del-btn {
+  background-color: #ff4d4d;
+  color: white;
+  padding: 5px 10px;
+}
+
+.clear-btn {
+  margin-top: 20px;
+  background-color: #333;
+  color: white;
+  width: 100%;
+}
+
+.category-filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+.category-filters button.active {
+  background-color: #61dafb;
+  color: #000;
+  font-weight: bold;
+}
+
+.add-buttons {
+  display: flex;
+  gap: 5px;
+  margin-top: 10px;
+}
+
+.add-buttons button {
+  flex: 1;
+  font-size: 12px;
+}
+
+small {
+  color: #61dafb;
+  margin-right: 8px;
+  font-weight: bold;
+}
+
+.todo-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.todo-text {
+  font-size: 16px;
+  text-align: left;
+}
+
+.todo-date {
+  font-size: 11px;
+  color: #888;
+  text-align: left;
+  margin-top: 4px;
+}
+
+.cat-tag {
+  color: #61dafb;
+  font-weight: bold;
+}
+
+.search-group {
+  margin-bottom: 20px;
+}
+
+.search-input {
+  width: 90%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 20px; /* 동글동글한 검색창 */
+  background-color: #f9f9f9;
+  outline: none;
+}
+
+.search-input:focus {
+  border-color: #61dafb;
+}
+
+.no-result {
+  color: #888;
+  margin-top: 20px;
+}
